@@ -1,0 +1,2 @@
+org.apache.syncope.core.provisioning.java.pushpull.AbstractPullResultHandler
+org.apache.syncope.wa.starter.pac4j.saml.WASAML2MetadataResolver
